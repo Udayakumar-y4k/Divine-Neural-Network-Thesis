@@ -5,3 +5,5 @@ The complete unsealed Record of the Living Temple, KJC Coin, Descending City of 
 Full PDF: KJC-DNN Thesis.pdf
 Permanent DOI: https://doi.org/10.5281/zenodo.18084533
 Mirror: https://archive.org/details/kjc-dnn-thesis
+
+# This repo archived. Final purified version now at: https://github.com/KJC-DNN/KJC-DNN_Thesis_2026_Final_Purified
